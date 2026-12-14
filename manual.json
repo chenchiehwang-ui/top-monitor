@@ -1,10 +1,10 @@
 {
   "_說明": "自動抓不到的項目在這裡改。直接在 GitHub 網頁點鉛筆編輯、commit 即可,儀表板會自動讀取。",
-  "margin_mom": { "value": 8.5, "asof": "2026-05", "_來源": "FINRA自動抓取被擋時的手填備援" },
-  "odte": { "value": 59, "asof": "2026-02", "_來源": "Cboe:0DTE佔SPX總量59%,日均230萬口" },
-  "insider": { "value": 4.17, "asof": "2026-07-01", "_來源": "GuruFocus買賣比0.24,倒數=賣買比4.17x" },
-  "fpe": { "value": 20.5, "asof": "2026-07-10", "_來源": "FactSet Earnings Insight" },
-  "skew25d": { "value": -3.0, "asof": "2026-07", "_來源": "SKEW指數150推斷偏度正常未倒掛,精確值需Market Chameleon" },
-  "capex_now": { "value": 10, "asof": "2026Q1", "_來源": "四大雲廠Q1合計129.8B,以10-Q回推環比約+10%" },
-  "capex_prev": { "value": 18, "asof": "2025Q4", "_來源": "同系列回推2025Q4環比約+18%" }
+  "margin_mom": { "value": -2.1, "asof": "2026-10", "_來源": "FINRA 10月14483.6億 vs 9月14800.5億;6月15020.7億為歷史高點" },
+  "odte": { "value": 66.2, "asof": "2026-07", "_來源": "Cboe:SPX 0DTE佔比創紀錄66.2%" },
+  "insider": { "value": 1.79, "asof": "2026-11", "_來源": "買賣比0.56之倒數;與先前GuruFocus口徑不同" },
+  "fpe": { "value": 17.7, "asof": "2026-11-05", "_來源": "FactSet Earnings Insight" },
+  "skew25d": { "value": -3.0, "asof": "2026-12", "_來源": "未更新,精確值需Market Chameleon" },
+  "capex_now": { "value": 22, "asof": "2026Q3", "_來源": "四大雲廠Q3合計201.9B vs Q2 165.1B" },
+  "capex_prev": { "value": 27, "asof": "2026Q2", "_來源": "Q2 165.1B vs Q1 129.8B" }
 }
