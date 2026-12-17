@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-16T09:54:23Z",
+  "generated": "2026-12-17T02:36:07Z",
   "auto": {
     "margin_mom": {
       "value": -6.1,
       "asof": "Nov-26",
       "ok": true,
-      "fetched": "2026-12-16 09:54 UTC"
+      "fetched": "2026-12-17 02:36 UTC"
     },
     "top10": {
-      "value": 36.1,
-      "asof": "2026-12-16",
+      "value": 36.0,
+      "asof": "2026-12-17",
       "ok": true,
-      "fetched": "2026-12-16 09:54 UTC"
+      "fetched": "2026-12-17 02:36 UTC"
     },
     "buffett": {
       "value": 254.7,
       "asof": "2026-07-01",
       "ok": true,
-      "fetched": "2026-12-16 09:54 UTC"
+      "fetched": "2026-12-17 02:36 UTC"
     },
     "m2_ndx_gap": {
       "value": 3.3,
@@ -25,19 +25,19 @@
       "ndx_yoy": 2.6,
       "asof": "2026-10-01",
       "ok": true,
-      "fetched": "2026-12-16 09:54 UTC"
+      "fetched": "2026-12-17 02:36 UTC"
     },
     "h41": {
       "value": 2.992,
       "asof": "2026-12-09",
       "ok": true,
-      "fetched": "2026-12-16 09:54 UTC"
+      "fetched": "2026-12-17 02:36 UTC"
     },
     "skew_index": {
-      "value": 135.6,
-      "asof": "12/15/2026",
+      "value": 139.5,
+      "asof": "12/16/2026",
       "ok": true,
-      "fetched": "2026-12-16 09:54 UTC"
+      "fetched": "2026-12-17 02:36 UTC"
     }
   }
 }
