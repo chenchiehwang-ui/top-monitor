@@ -1,43 +1,44 @@
 {
-  "generated": "2026-12-25T02:40:19Z",
+  "generated": "2026-12-26T02:27:51Z",
   "auto": {
     "margin_mom": {
-      "value": -6.1,
-      "asof": "Nov-26",
+      "value": -2.1,
+      "asof": "2026-10",
+      "note": "自動來源被擋,使用 manual.json 手填值",
       "ok": true,
-      "fetched": "2026-12-25 02:40 UTC"
+      "fetched": "2026-12-26 02:27 UTC"
     },
     "top10": {
       "value": 36.9,
-      "asof": "2026-12-25",
+      "asof": "2026-12-26",
       "ok": true,
-      "fetched": "2026-12-25 02:40 UTC"
+      "fetched": "2026-12-26 02:27 UTC"
     },
     "buffett": {
       "value": 254.6,
       "asof": "2026-07-01",
       "ok": true,
-      "fetched": "2026-12-25 02:40 UTC"
+      "fetched": "2026-12-26 02:27 UTC"
     },
     "m2_ndx_gap": {
-      "value": -2.7,
+      "value": -3.0,
       "m2_yoy": 6.2,
-      "ndx_yoy": 8.9,
+      "ndx_yoy": 9.1,
       "asof": "2026-11-01",
       "ok": true,
-      "fetched": "2026-12-25 02:40 UTC"
+      "fetched": "2026-12-26 02:27 UTC"
     },
     "h41": {
       "value": 2.996,
       "asof": "2026-12-16",
       "ok": true,
-      "fetched": "2026-12-25 02:40 UTC"
+      "fetched": "2026-12-26 02:27 UTC"
     },
     "skew_index": {
       "value": 152.4,
       "asof": "12/24/2026",
       "ok": true,
-      "fetched": "2026-12-25 02:40 UTC"
+      "fetched": "2026-12-26 02:27 UTC"
     }
   }
 }
